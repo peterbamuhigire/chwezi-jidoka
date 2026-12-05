@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "tasks": [
+    {
+      "id": "TASK-001",
+      "title": "Implement slugify for ASCII titles",
+      "depends_on": [],
+      "scope": ["toy/text.py", "tests/test_slugify.py"],
+      "acceptance": [
+        {
+          "id": "AC-001",
+          "description": "slugify lower-cases, joins words with single hyphens and drops other punctuation",
+          "commands": [["python", "-B", "-m", "unittest", "tests.test_slugify"]],
+          "cwd": "."
+        },
+        {
+          "id": "AC-002",
+          "description": "slugify of an empty or punctuation-only title returns an empty string",
+          "commands": [["python", "-B", "-m", "unittest", "tests.test_slugify.EmptyTitleTests"]],
+          "cwd": "."
+        }
+      ],
+      "state": "pending",
+      "evidence": []
+    },
+    {
+      "id": "TASK-002",
+      "title": "Document slugify in the README",
+      "depends_on": ["TASK-001"],
+      "scope": ["README.md"],
+      "acceptance": [
+        {
+          "id": "AC-003",
+          "description": "README shows one slugify example whose output matches the implementation",
+          "evidence_oracle": "Reviewer runs the README example and sees the printed slug"
+        }
+      ],
+      "state": "pending",
+      "evidence": []
+    }
+  ]
+}

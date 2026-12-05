@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use or study this software, please cite it as below."
+title: "Jidoka Automated Development (JAD)"
+type: software
+authors:
+  - family-names: Bamuhigire
+    given-names: Peter
+    affiliation: "Chwezi Core Systems"
+version: 2.6.1
+date-released: 2026-12-06
+license: GPL-3.0-only
+repository-code: "https://github.com/peterbamuhigire/chwezi-jidoka"
+url: "https://github.com/peterbamuhigire/chwezi-jidoka"
+abstract: >-
+  An unattended runner for coding agents (Claude Code or Codex CLI). It takes an
+  owner-approved, committed plan and runs one fresh agent session per slice in an
+  isolated Git worktree. The runner, not the agent, runs the verification commands,
+  and it stops the line with a recorded reason when a check fails or a decision is
+  needed. It keeps a durable journal and job receipts so a run can be recovered after
+  a crash or reboot.
+keywords:
+  - coding agents
+  - unattended software development
+  - jidoka
+  - verification
+  - git worktree

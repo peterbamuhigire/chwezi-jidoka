@@ -1,0 +1,17 @@
+{
+  "runner": "claude",
+  "runner_args": [],
+  "plan": "docs/plans/example/PLAN.md",
+  "plan_contract": "docs/plans/example/contract.json",
+  "verify": [
+    ["python", "-B", "-m", "unittest", "discover", "-s", "tests", "-t", "."]
+  ],
+  "session_timeout_seconds": 1800,
+  "max_hours": 2,
+  "max_sessions": 6,
+  "max_gate_failures": 2,
+  "publish": false,
+  "remote": "origin",
+  "target_branch": "main",
+  "worktree_root": "../toy-project-autorun"
+}

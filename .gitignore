@@ -1,0 +1,16 @@
+# Python bytecode and caches
+__pycache__/
+*.py[cod]
+
+# Editor and operating-system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Local runner worktrees, if a reader points worktree_root inside this repository
+*-autorun/
+
+# Logs and temporary files
+*.log
+*.tmp

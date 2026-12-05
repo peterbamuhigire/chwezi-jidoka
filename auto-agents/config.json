@@ -1,0 +1,30 @@
+{
+  "runner": "claude",
+  "runner_args": [],
+  "runner_args_by_runner": {
+    "claude": [],
+    "codex": []
+  },
+  "login_mode": "plan",
+  "plan": "docs/plans/example/PLAN.md",
+  "verify": [
+    ["python", "-B", "-m", "unittest", "discover", "-s", "tests"]
+  ],
+  "final_verify": [],
+  "session_timeout_seconds": 3600,
+  "verification_timeout_seconds": 1800,
+  "max_hours": 4,
+  "max_sessions": 20,
+  "max_gate_failures": 3,
+  "max_rate_retries": 3,
+  "initial_backoff_seconds": 60,
+  "max_backoff_seconds": 3600,
+  "usage_wait_seconds": 18000,
+  "recovery_policy": "manual",
+  "verification_replay_safe": false,
+  "max_recovery_attempts": 2,
+  "publish": false,
+  "remote": "origin",
+  "target_branch": "main",
+  "worktree_root": "../example-autorun"
+}
